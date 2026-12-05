@@ -1,0 +1,9 @@
+# Secrets and per-machine data: never commit these
+client_secret*.json
+token.json
+state.json
+*.tmp
+*.log
+*.log.*
+.venv/
+__pycache__/
